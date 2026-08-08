@@ -42,9 +42,6 @@ URBridge.full_bridge_bound
 8. `URMatchingBridgeFinal.lean` — low-degree/cubic split and final theorem.
 9. `URMatchingBridge.lean` — umbrella import.
 
-The accompanying mathematical proof is in
-`docs/complete_proof_ur_matching_bridge_conjecture.md`.
-
 ## Trusted boundary
 
 The matching constructions, state identities, lifting arguments, accounting,
